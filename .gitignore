@@ -74,3 +74,12 @@ venv.bak/
 temp/
 tmp/
 .python-version
+
+# Generated outputs (reports, debug artifacts)
+examples/*.html
+examples/*.json
+examples/*.jpg
+examples/*.png
+
+# Claude memory
+.claude/
