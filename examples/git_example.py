@@ -234,7 +234,7 @@ tokenizer.eval()  # same for the tokenizer encoder/decoder
 predictor = KronosPredictor(model, tokenizer, max_context=512)
 
 # ── 3. Settings ──────────────────────────────────────────────────────────────
-TICKERS  = ["LREN3.SA", "ASAI3.SA", "PRIO3.SA", "GOAU3.SA", "KLBN11.SA", "POMO4.SA"]
+TICKERS  = ["LREN3.SA", "ASAI3.SA", "PRIO3.SA", "GOAU4.SA", "KLBN11.SA", "POMO4.SA"]
 LOOKBACKS = [10, 50, 60, 90, 200]
 PRED_LEN = 1
 
